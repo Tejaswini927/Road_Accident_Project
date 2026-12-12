@@ -1,0 +1,8 @@
+- Streamlit :
+Creates interactive dashboard.
+- Pandas :
+Reads and analyzes CSV datasets.
+- Matplotlib :
+Creates charts and graphs.
+- Seaborn :
+Creates statistical visualizations.
