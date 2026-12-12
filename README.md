@@ -2,11 +2,17 @@
 
 ## 📌 Project Overview
 
-Road Accident Data Analysis and Hotspot Identification is a Data Science project that analyzes road accident data across India.
+Road Accident Data Analysis and Hotspot Identification is a Data Science and Data Analytics project that analyzes road accident data across India.
 
 The project focuses on identifying accident-prone states, analyzing fatalities, understanding collision patterns, studying traffic violations, and examining city-wise accident statistics.
 
 An interactive dashboard is developed using Python and Streamlit to visualize accident data and generate meaningful insights.
+
+## 🌐 Live Dashboard
+
+🚀 **[Click Here to View Live Dashboard](https://tejaswini-road-accident-data-analysis.streamlit.app/)**
+
+> Replace `YOUR_STREAMLIT_APP_URL` with your actual deployed Streamlit application URL.
 
 ## 🎯 Project Objectives
 
@@ -21,21 +27,25 @@ An interactive dashboard is developed using Python and Streamlit to visualize ac
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- Streamlit
-- Matplotlib
-- Seaborn
-- Visual Studio Code
-- Git and GitHub
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Pandas | Data Analysis and Manipulation |
+| Streamlit | Interactive Dashboard Development |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Data Visualization |
+| Visual Studio Code | Development Environment |
+| Git | Version Control |
+| GitHub | Project Hosting |
 
 ## 📂 Project Structure
 
+```text
 Road_Accident_Project/
 │
 ├── Dataset/
-│   ├── cleaned/
-│   └── original/
+│   ├── original/
+│   └── cleaned/
 │
 ├── Notebook/
 │
@@ -88,9 +98,11 @@ The project uses road accident datasets related to India, covering:
 - Types of collisions
 - Traffic violations
 
-**Dataset Source:**(https://data.opencity.in/dataset/road-accidents-in-india-2024?utm_source=chatgpt.com)
+**Dataset Source:** [OpenCity – Road Accidents in India 2024](https://data.opencity.in/dataset/road-accidents-in-india-2024)
 
 ## ⚙️ Installation and Execution
+
+Follow these steps to run the project on your local machine.
 
 ### Step 1: Clone the Repository
 
@@ -104,7 +116,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Road_Accident_Project
 ```
 
-### Step 3: Create Virtual Environment
+### Step 3: Create a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -112,7 +124,7 @@ python -m venv venv
 
 ### Step 4: Activate Virtual Environment
 
-For Windows:
+For Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -129,6 +141,8 @@ python -m pip install -r requirements.txt
 ```bash
 python -m streamlit run app.py
 ```
+
+The dashboard will open in your default web browser.
 
 ## 📈 Expected Outcomes
 
@@ -148,16 +162,18 @@ python -m streamlit run app.py
 
 ## 👩‍💻 Project Details
 
-**Project Title:** Road Accident Data Analysis and Hotspot Identification
+| Category | Details |
+|---|---|
+| Project Title | Road Accident Data Analysis and Hotspot Identification |
+| Domain | Data Science and Data Analytics |
+| Programming Language | Python |
+| Framework | Streamlit |
+| Project Type | Academic / B.Tech Project |
 
-**Domain:** Data Science and Data Analytics
+## 🙏 Acknowledgement
 
-**Programming Language:** Python
+The dataset used in this project is sourced from OpenCity.
 
-**Framework:** Streamlit
+## ⭐ Support
 
-**Project Type:** Academic / B.Tech Project
-
----
-
-⭐ If you find this project useful, consider giving it a star on GitHub!
+If you find this project useful, consider giving it a star ⭐ on GitHub!
