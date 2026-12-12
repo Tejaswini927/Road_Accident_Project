@@ -10,9 +10,8 @@ An interactive dashboard is developed using Python and Streamlit to visualize ac
 
 ## 🌐 Live Dashboard
 
-🚀 **[Click Here to View Live Dashboard](https://tejaswini-road-accident-data-analysis.streamlit.app/)**
-
-> Replace `YOUR_STREAMLIT_APP_URL` with your actual deployed Streamlit application URL.
+🚀 **[Click Here to View Live Dashboard]
+(https://tejaswini-road-accident-data-analysis.streamlit.app/)**
 
 ## 🎯 Project Objectives
 
